@@ -1,8 +1,9 @@
 streamlit
-langchain
-langchain-community
-langchain-google-genai
-faiss-cpu
 youtube-transcript-api
+langchain-text-splitters
+langchain-community
 sentence-transformers
+faiss-cpu
 python-dotenv
+groq
+langchain-core
