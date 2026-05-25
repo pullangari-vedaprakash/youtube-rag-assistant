@@ -61,7 +61,7 @@ LLM Response Generation
 
 ## 🏠 Main Interface
 
-![Main UI](images/home.png)
+![Main UI](images/chat.png)
 
 ---
 
@@ -73,7 +73,7 @@ LLM Response Generation
 
 ## 💬 Question Answering
 
-![Chat](images/chat.png)
+![Chat](images/home.png)
 
 ---
 
